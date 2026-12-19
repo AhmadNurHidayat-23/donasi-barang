@@ -1,6 +1,6 @@
 # Donasi Barang
 
-**Beri Lagi** mempertemukan barang layak pakai dengan penerima baru, melalui pengajuan privat dan konfirmasi serah terima oleh kedua pihak.
+**Beri Lagi** mempertemukan barang yang layak pakai dengan penerima baru, melalui pengajuan privat dan konfirmasi serah terima oleh kedua pihak.
 
 ## Fitur
 
